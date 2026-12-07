@@ -6,7 +6,7 @@ title: People
 
 Hyperlinks to the professional home pages for people who have contributed to (and/or are contributing to) the research and/or application of case-based reasoning. If you would like to be included, please add your entry or open a pull request on [GitHub](https://github.com/CaseBasedReasoning/casebasedreasoning.github.io). Links marked *(archived page)* point to a saved copy on web.archive.org because the original page no longer exists.
 
-[A](#A) [B](#B) [C](#C) [D](#D) [E](#E) [F](#F) [G](#G) [H](#H) [I](#I) [J](#J) [K](#K) [L](#L) [M](#M) [N](#N) [O](#O) [P](#P) [Q](#Q) [R](#R) [S](#S) [T](#T) [U](#U) [V](#V) [W](#W) [X](#X) [Y](#Y) [Z](#Z)
+[A](#A) [B](#B) [C](#C) [D](#D) [E](#E) [F](#F) [G](#G) [H](#H) [I](#I) [J](#J) [K](#K) [L](#L) [M](#M) [N](#N) [O](#O) [P](#P) [Q](#Q) [R](#R) [S](#S) [T](#T) [U](#U) [V](#V) [W](#W) [X](#X) [Y](#Y) [Z](#Z) · [In Memoriam](#in-memoriam)
 
 ## A
 
@@ -14,7 +14,7 @@ Hyperlinks to the professional home pages for people who have contributed to (an
 * Adeyanju, Ibrahim (Robert Gordon University, Scotland)
 * [Aha, David (Naval Research Laboratory, USA)](https://web.archive.org/web/20131022055945/http://home.earthlink.net:80/~dwaha/) *(archived page)*
 * [Aimeur, Esma (University of Montreal, Canada)](http://www.iro.umontreal.ca/~aimeur/)
-* [Althoff, Klaus-Dieter (University of Hildesheim, Germany)](https://web.archive.org/web/20260214164013/https://www.uni-hildesheim.de/en/fb4/institutes/ifi/intelligent-information-systems/staff/prof-dr-klaus-dieter-althoff/) *(archived page)*
+* [Althoff, Klaus-Dieter (University of Hildesheim & DFKI, Germany; retired)](https://web.archive.org/web/20260214164013/https://www.uni-hildesheim.de/en/fb4/institutes/ifi/intelligent-information-systems/staff/prof-dr-klaus-dieter-althoff/) *(archived page)*
 * [Arcos, Josep-Lluis (Artificial Intelligence Research Institute, Spain)](https://www.iiia.csic.es/~arcos/en/)
 * [Armengol, Eva (Artificial Intelligence Research Institute, Spain)](https://www.iiia.csic.es/~eva/)
 * [Ashley, Kevin (University of Pittsburgh, USA)](https://www.law.pitt.edu/people/kevin-d-ashley)
@@ -104,7 +104,6 @@ Hyperlinks to the professional home pages for people who have contributed to (an
 
 ## M
 
-* [Marling, Cindy (Ohio University, USA)](https://web.archive.org/web/20130527103222/http://oucsace.cs.ohiou.edu/~marling/) *(archived page)*
 * [Massie, Stewart (Robert Gordon University, Scotland)](https://www3.rgu.ac.uk/dmstaff/massie-stewart)
 * [Mata, Aitor (University of Salamanca, Spain)](https://web.archive.org/web/20130611224122/http://bisite.usal.es/index.php?option=com_content&task=view&id=128&Itemid=122) *(archived page)*
 * [McGinty, Lorraine (University College Dublin, Ireland)](https://people.ucd.ie/lorraine.mcginty)
@@ -128,7 +127,6 @@ Hyperlinks to the professional home pages for people who have contributed to (an
 
 * [Patterson, David (University of Ulster, Northern Ireland)](https://web.archive.org/web/20020818164946/http://www.infc.ulst.ac.uk:80/cgi-bin/infdb/homePage?email=wd.patterson) *(archived page)*
 * [Perner, Petra (Institute of Computer Vision and Applied CS, Germany)](http://www.ibai-research.de/)
-* [Petridis, Miltos (Middlesex University, England)](https://cs.mdx.ac.uk/miltos-petridis/)
 * [Plaza, Enric (Artificial Intelligence Research Institute, Spain)](https://iiia.csic.es/~enric/Enric-IIIA/Enric_@_IIIA.html)
 * [Portinale, Luigi (Università del Piemonte Orientale, Italy)](http://people.unipmn.it/portinal)
 
@@ -141,7 +139,6 @@ Hyperlinks to the professional home pages for people who have contributed to (an
 * [Ram, Ashwin (PARC, USA)](https://en.wikipedia.org/wiki/Ashwin_Ram)
 * [Reccio-Garcia, Juan Antonio (University Complutense de Madrid, Spain)](http://gaia.fdi.ucm.es/people/juanan/)
 * [Ricci, Francesco (Free University of Bozen-Bolzano, Italy)](https://next.unibz.it/en/faculties/computer-science/academic-staff/person/12016-francesco-ricci)
-* [Richter, Michael (University of Kaiserslautern, Germany)](https://web.archive.org/web/20090201193502/http://freenet-homepage.de:80/mmrichter/) *(archived page)*
 * [Rissland, Edwina L. (University of Massachusetts, USA)](http://www.cs.umass.edu/~rissland/)
 * [Roth-Berghofer, Thomas (University of West London, England)](http://thomas.roth-berghofer.de/)
 * [Rubin, Jonathan (University of Auckland, New Zealand)](https://web.archive.org/web/20160126061243/https://www.cs.auckland.ac.nz/~jrub001/) *(archived page)*
@@ -191,6 +188,14 @@ Hyperlinks to the professional home pages for people who have contributed to (an
 ## Z
 
 * [Zarka, Raafat (INSA, France)](https://web.archive.org/web/20110912010140/http://liris.cnrs.fr:80/raafat.zarka/doku.php?id=start) *(archived page)*
+
+## In Memoriam
+
+We remember colleagues who shaped the case-based reasoning community.
+
+* [Marling, Cindy (Ohio University, USA)](https://web.archive.org/web/20130527103222/http://oucsace.cs.ohiou.edu/~marling/) *(archived page)*
+* [Petridis, Miltos (Middlesex University, England)](https://cs.mdx.ac.uk/miltos-petridis/)
+* [Richter, Michael (University of Kaiserslautern, Germany)](https://web.archive.org/web/20090201193502/http://freenet-homepage.de:80/mmrichter/) *(archived page)*
 
 ---
 *Migrated from the [CBR Wiki](https://web.archive.org/web/2013/http://cbrwiki.fdi.ucm.es/mediawiki/index.php/People) archive.*
