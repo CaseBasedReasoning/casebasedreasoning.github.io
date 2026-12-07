@@ -1,8 +1,50 @@
 # International Meetings
 
 ## International Conference on Case-Based Reasoning
-We advise people interested in CBR to check this page and the iccbr.org web site for information on upcoming and past CBR meetings. There have been reports on commercial conference organizations using the brand name ICCBR for for-profit activities. We would like to make clear that conferences not listed here or at iccbr.org are not endorsed by or affiliated with the CBR community.
+All ICCBR proceedings are listed on [Springer's ICCBR conference page](https://link.springer.com/conference/iccbr). We advise people interested in CBR to check this page and the [iccbr.org](https://www.iccbr.org) web site for information on upcoming and past CBR meetings. There have been reports on commercial conference organizations using the brand name ICCBR for for-profit activities. We would like to make clear that conferences not listed here or at iccbr.org are not endorsed by or affiliated with the CBR community.
 From 2010, ICCBR and ECCBR have been merged in a single conference series, called ICCBR. As there have been 8 previous ICCBR events and 9 previous ECCBR events, ICCBR 2010 is considered the 18th ICCBR.
+- ICCBR 2026 (#34: 13-16 August 2026)
+Lukas Malburg and Kerstin Bach (Eds.): Case-Based Reasoning Research and Development: 34th International Conference on Case-Based Reasoning. Bremen, Germany, August 13-16, 2026. LNAI 16780 Springer 2026
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-032-33865-5](https://doi.org/10.1007/978-3-032-33865-5).
+- ICCBR 2025 (#33: 30 June - 3 July 2025)
+Isabelle Bichindaritz and Beatriz López (Eds.): Case-Based Reasoning Research and Development: 33rd International Conference on Case-Based Reasoning. Biarritz, France, June 30 - July 3, 2025. LNAI 15662 Springer 2025
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-031-96559-3](https://doi.org/10.1007/978-3-031-96559-3).
+- ICCBR 2024 (#32: 1-4 July 2024)
+Juan A. Recio-Garcia, Mauricio G. Orozco-del-Castillo and Derek Bridge (Eds.): Case-Based Reasoning Research and Development: 32nd International Conference on Case-Based Reasoning. Mérida, Mexico, July 1-4, 2024. LNAI 14775 Springer 2024
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-031-63646-2](https://doi.org/10.1007/978-3-031-63646-2).
+- ICCBR 2023 (#31: 17-20 July 2023)
+Stewart Massie and Sutanu Chakraborti (Eds.): Case-Based Reasoning Research and Development: 31st International Conference on Case-Based Reasoning. Aberdeen, UK, July 17-20, 2023. LNAI 14141 Springer 2023
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-031-40177-0](https://doi.org/10.1007/978-3-031-40177-0).
+- ICCBR 2022 (#30: 12-15 September 2022)
+Mark T. Keane and Nirmalie Wiratunga (Eds.): Case-Based Reasoning Research and Development: 30th International Conference on Case-Based Reasoning. Nancy, France, September 12-15, 2022. Springer 2022
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-031-14923-8](https://doi.org/10.1007/978-3-031-14923-8).
+- ICCBR 2021 (#29: 13-16 September 2021)
+Antonio A. Sánchez-Ruiz and Michael W. Floyd (Eds.): Case-Based Reasoning Research and Development: 29th International Conference on Case-Based Reasoning. Salamanca, Spain, September 13-16, 2021. Springer 2021
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-030-86957-1](https://doi.org/10.1007/978-3-030-86957-1).
+- ICCBR 2020 (#28: 8-12 June 2020)
+Ian Watson and Rosina Weber (Eds.): Case-Based Reasoning Research and Development: 28th International Conference on Case-Based Reasoning. Salamanca, Spain, June 8-12, 2020. Springer 2020
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-030-58342-2](https://doi.org/10.1007/978-3-030-58342-2).
+- ICCBR 2019 (#27: 8-12 September 2019)
+Kerstin Bach and Cindy Marling (Eds.): Case-Based Reasoning Research and Development: 27th International Conference on Case-Based Reasoning. Otzenhausen, Germany, September 8-12, 2019. Springer 2019
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-030-29249-2](https://doi.org/10.1007/978-3-030-29249-2).
+- ICCBR 2018 (#26: 9-12 July 2018)
+Michael T. Cox, Peter Funk and Shahina Begum (Eds.): Case-Based Reasoning Research and Development: 26th International Conference on Case-Based Reasoning. Stockholm, Sweden, July 9-12, 2018. Springer 2018
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-030-01081-2](https://doi.org/10.1007/978-3-030-01081-2).
+- ICCBR 2017 (#25: 26-28 June 2017)
+David W. Aha and Jean Lieber (Eds.): Case-Based Reasoning Research and Development: 25th International Conference on Case-Based Reasoning. Trondheim, Norway, June 26-28, 2017. Springer 2017
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-319-61030-6](https://doi.org/10.1007/978-3-319-61030-6).
+- ICCBR 2016 (#24: 31 October - 2 November 2016)
+Ashok Goel, M. Belén Díaz-Agudo and Thomas Roth-Berghofer (Eds.): Case-Based Reasoning Research and Development: 24th International Conference on Case-Based Reasoning. Atlanta, GA, USA, October 31 - November 2, 2016. Springer 2016
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-319-47096-2](https://doi.org/10.1007/978-3-319-47096-2).
+- ICCBR 2015 (#23: 28-30 September 2015)
+Eyke Hüllermeier and Mirjam Minor (Eds.): Case-Based Reasoning Research and Development: 23rd International Conference on Case-Based Reasoning. Frankfurt am Main, Germany, September 28-30, 2015. Springer 2015
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-319-24586-7](https://doi.org/10.1007/978-3-319-24586-7).
+- ICCBR 2014 (#22: 29 September - 1 October 2014)
+Luc Lamontagne and Enric Plaza (Eds.): Case-Based Reasoning Research and Development: 22nd International Conference on Case-Based Reasoning. Cork, Ireland, September 29 - October 1, 2014. Springer 2014
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-319-11209-1](https://doi.org/10.1007/978-3-319-11209-1).
+- ICCBR 2013 (#21: 8-11 July 2013)
+Sarah Jane Delany and Santiago Ontañón (Eds.): Case-Based Reasoning Research and Development: 21st International Conference on Case-Based Reasoning. Saratoga Springs, NY, USA, July 8-11, 2013. Springer 2013
+Online: At Springer's LINK service (subscription required), [doi:10.1007/978-3-642-39056-2](https://doi.org/10.1007/978-3-642-39056-2).
 - ICCBR 2012 (#20: 3-6 September 2012)
 Belén Díaz-Agudo and Ian Watson (Eds.): Case-Based Reasoning Research and Development: 20th International Conference on Case-Based Reasoning. Lyon, France, September 3-6, 2012. LNAI 7466 Springer 2012
 Online: At Springer's LINK service (subscription required), doi:10.1007/978-3-642-32986-9.
