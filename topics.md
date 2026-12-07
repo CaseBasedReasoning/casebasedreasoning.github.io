@@ -1,15 +1,15 @@
 Welcome to Case-Based Reasoning (CBR) Topics. This page lists pointers to pages dedicated to specific topics of interest to CBR researchers and practitioners. The responsible editors are listed at the bottom of each page. We welcome suggestions for additional pages and page-specific content.
 
 
-## Computer Cooking Competition
+## [Computer Cooking Competition](./computer_cooking_competition.md)
 
-## Game/AI
+## [Game/AI](./game_ai.md)
 
-## Case-Based Recommender Systems
+## [Case-Based Recommender Systems](./recommender_systems.md)
 
-## Textual Case-Based Reasoning
+## [Textual Case-Based Reasoning](./textual_cbr.md)
 
-## WebCBR
+## [WebCBR](./webcbr.md)
 
 ## Additional Topics
 
