@@ -16,8 +16,6 @@ Excerpted from Aamodt, A., & Plaza, E. (1994). Case-based reasoning: Foundationa
 
 [Topics](./topics.md)
 
-[Course Material](./course_material.md)
-
 [Industry](./industry.md)
 
 [Information Sources](./resources.md)
