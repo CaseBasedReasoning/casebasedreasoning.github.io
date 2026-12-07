@@ -23,7 +23,7 @@ Hyperlinks to the professional home pages for people who have contributed to (an
 ## B
 
 * [Baccigalupo, Claudio (Artificial Intelligence Research Institute, Spain)](http://www.iiia.csic.es/~claudio)
-* [Bach, Kerstin (University of Hildesheim, Germany)](http://www.uni-hildesheim.de/index.php?id=2045)
+* [Bach, Kerstin (Norwegian University of Science and Technology, Norway)](https://www.ntnu.edu/employees/kerstin.bach)
 * [Bakkes, Sander (Amsterdam University of Applied Sciences, Netherlands)](http://sander.landofsand.com/)
 * [Baydin, Atilim Gunes (Artificial Intelligence Research Institute, Spain)](http://www.iiia.csic.es/~gunesbaydin/)
 * [Bergmann, Ralph (University of Trier, Germany)](http://www.uni-trier.de/index.php?id=12983)
