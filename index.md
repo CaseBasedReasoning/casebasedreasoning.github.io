@@ -16,6 +16,8 @@ Excerpted from Aamodt, A., & Plaza, E. (1994). Case-based reasoning: Foundationa
 
 [Topics](./topics.md)
 
+[CBR and Large Language Models](./cbr_llm.md)
+
 [Course Material](./course_material.md)
 
 [Industry](./industry.md)

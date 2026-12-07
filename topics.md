@@ -11,6 +11,8 @@ Welcome to Case-Based Reasoning (CBR) Topics. This page lists pointers to pages 
 
 ## [WebCBR](./webcbr.md)
 
+## [CBR and Large Language Models](./cbr_llm.md)
+
 ## Additional Topics
 
 We seek Page Editors to create and maintain (for 1 year) any of the following pages on subtopics of case-based reasoning:
